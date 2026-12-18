@@ -1,0 +1,6 @@
+{
+  "name": "Imposter",
+  "description": "Offline multiplayer party game of deduction, secret words, and hidden imposters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
